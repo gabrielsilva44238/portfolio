@@ -1,0 +1,28 @@
+const MyProfile = {
+    id: 1,
+    username: "gabrielsilva",
+    email: "gabrielsilva44238@gmail.com@gmail.com",
+    name: "Gabriel Silva",
+    slug: "Gabriel Silva",
+    nickname: "gabriel",
+    gender: "M",
+    image: '/images/logo.jpg',
+    dob: "1996.07.11",
+    website: "string",
+    contact: "string",
+    contact_email: "gabrielsilva44238@gmail.com@gmail.com",
+    linkedin: "/",
+    github: "https://github.com/",
+    address: "Braga, Portugal",
+    about: "",
+    is_portfolio_user: "string",
+    resume_link: "/resume/Gabriel Resume.pdf",
+    is_active: "string",
+    is_staff: "string",
+    is_superuser: "string",
+    date_joined: "6 Jul 2024",
+    last_login: "6 Jul 2024",
+    updated_at: "6 Jul 2024",
+};
+
+export default MyProfile;
